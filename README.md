@@ -1,7 +1,14 @@
-Organiza-me — atualização visual e tarefas pendentes
+# Organiza-me — atualização visual e organização
 
-Aplicação pessoal de agenda e notas, em português europeu.
+Esta versão mantém a paleta rosa e lilás suave e usa ícones vetoriais desenhados, sem emojis.
 
-Novidade: a área Notas inclui uma pasta especial chamada “Tarefas pendentes”, com uma lista de verificação simples. Podes adicionar itens, assinalá-los como concluídos, apagá-los e limpar os concluídos. A lista fica guardada no mesmo armazenamento local da aplicação.
+Inclui:
+- Agenda com lembretes diários e semanais em separadores independentes.
+- Notas organizadas em pastas e subpastas, com notas de texto e fotografias.
+- Pasta especial **Tarefas pendentes**, com uma checklist simples.
+- Cópia de segurança e importação de dados nas Definições.
 
-Para atualizar no GitHub Pages, substitui os ficheiros existentes pelos ficheiros desta pasta (index.html, icon.svg, manifest.json e sw.js) e faz commit. Os dados já guardados no navegador são preservados, desde que não limpes os dados do site nem mudes a origem/endereço da aplicação.
+## Atualizar no GitHub
+Substitui na raiz do repositório os ficheiros `index.html`, `sw.js`, `manifest.json` e `icon.svg` por estes. Faz Commit changes e aguarda que GitHub Pages conclua a publicação.
+
+A aplicação guarda os dados no armazenamento local do navegador. Mantém o mesmo endereço e navegador. Antes de atualizares, é prudente exportar uma cópia de segurança em Definições.
