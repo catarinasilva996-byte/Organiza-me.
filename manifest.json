@@ -1,0 +1,16 @@
+{
+  "name": "Organiza-me",
+  "short_name": "Organiza-me",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#fbf7f8",
+  "theme_color": "#f6eaf0",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
